@@ -1,0 +1,41 @@
+======================================================================
+                             TAX INVOICE                              
+======================================================================
+
+Invoice #: INV-202611-0001
+Invoice Date: 2026-11-30
+Due Date: 2026-11-30
+Place of Supply: Maharashtra
+
+----------------------------------------------------------------------
+Billed To:     
+----------------------------------------------------------------------
+  Acme Corporation
+  Company: Example Business Inc.
+  123 Business St, Mumbai, Maharashtra 400001
+  Email: billing@acme.com
+  GSTIN: 27AABCCDDEEFFG
+
+----------------------------------------------------------------------
+Website Services Co.
+123 Web Dev Lane, Tech City, TC 12345
+Email: billing@websiteservices.com
+Phone: +91 12345 67890
+GSTIN: 27AABCCDDEEFFG
+======================================================================
+
+Description of Services                          Qty       Rate       Amount
+----------------------------------------------------------------------
+Website Design - Homepage                          1   ₹5000.00     ₹5000.00
+Homepage + 5 Inner Pages                           5   ₹1000.00     ₹5000.00
+Development Hours                                 20    ₹750.00    ₹15000.00
+----------------------------------------------------------------------
+Subtotal:                                                  ₹25000.00
+CGST @ 9%:                                                  ₹1275.00
+SGST @ 9%:                                                  ₹1275.00
+Total Tax:                                                  ₹2550.00
+Total Amount:                                              ₹27550.00
+======================================================================
+
+Thank you for your business!
+======================================================================
